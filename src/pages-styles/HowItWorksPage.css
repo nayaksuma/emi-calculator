@@ -1,0 +1,16 @@
+.steps-section .step-card {
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.steps-section .step-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px #203e2b0c;
+}
+
+.formula-card { box-shadow: 0 6px 18px #203e2b08; }
+.formula-defs > div { line-height: 1.45; }
+.notice-card p { max-width: 760px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .steps-section .step-card { transition: none; }
+}

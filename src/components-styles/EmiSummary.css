@@ -1,0 +1,12 @@
+.results-panel { min-width: 0; }
+
+.result-top h3 {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.stacked-bar { position: relative; }
+.principal-bar, .interest-bar { transition: width 240ms ease; }
+.legend strong { font-variant-numeric: tabular-nums; }
+.total-row strong { white-space: nowrap; }
+.result-note { max-width: 350px; }

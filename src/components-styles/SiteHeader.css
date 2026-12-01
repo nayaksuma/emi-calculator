@@ -1,0 +1,15 @@
+.topbar { position: relative; z-index: 10; }
+
+.nav-links a { transition: color 160ms ease, background-color 160ms ease; }
+.nav-links a:focus-visible,
+.nav-cta:focus-visible,
+.mobile-menu:focus-visible {
+  outline: 3px solid #a5d7b7;
+  outline-offset: 2px;
+}
+
+.nav-cta { white-space: nowrap; }
+
+@media (max-width: 520px) {
+  .nav-links.menu-open { z-index: 12; }
+}

@@ -1,0 +1,12 @@
+.calculator-wrap { padding-bottom: 4px; }
+.calculator-wrap .section-heading { align-items: flex-end; }
+.calculator-wrap .calculator-card { overflow: visible; isolation: isolate; }
+.calculator-wrap .inputs-panel { border-radius: 13px 0 0 13px; }
+.calculator-wrap .results-panel { border-radius: 0 13px 13px 0; }
+.calculator-wrap .below-cards > a { transition: gap 150ms ease; }
+.calculator-wrap .below-cards > a:hover { gap: 9px; }
+
+@media (max-width: 760px) {
+  .calculator-wrap .inputs-panel { border-radius: 13px 13px 0 0; }
+  .calculator-wrap .results-panel { border-radius: 0 0 13px 13px; }
+}

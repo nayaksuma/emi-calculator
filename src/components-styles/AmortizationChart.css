@@ -1,0 +1,13 @@
+.chart-card {
+  isolation: isolate;
+  transition: box-shadow 180ms ease, transform 180ms ease;
+}
+
+.chart-card:hover {
+  box-shadow: 0 14px 34px #16332914;
+}
+
+.line-chart { overflow: visible; }
+.chart-scroll { scrollbar-color: #bfd5c5 transparent; scrollbar-width: thin; }
+.chart-insight strong { color: #17664e; font-variant-numeric: tabular-nums; }
+.chart-legend { line-height: 1.5; }

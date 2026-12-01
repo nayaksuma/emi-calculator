@@ -1,0 +1,14 @@
+.about-hero .about-mark { transition: transform 200ms ease, box-shadow 200ms ease; }
+.about-hero .about-mark:hover { transform: rotate(0); box-shadow: 0 22px 50px #31583d20; }
+
+.values-grid article {
+  min-height: 170px;
+  transition: border-color 180ms ease, transform 180ms ease;
+}
+
+.values-grid article:hover { transform: translateY(-2px); border-color: #b8d7c1; }
+.about-note p { max-width: 850px; }
+
+@media (max-width: 520px) {
+  .values-grid article { min-height: auto; }
+}

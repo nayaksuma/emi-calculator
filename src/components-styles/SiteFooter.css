@@ -1,0 +1,14 @@
+.footer { gap: 18px; }
+
+.footer .brand:focus-visible {
+  outline: 3px solid #a5d7b7;
+  outline-offset: 3px;
+  border-radius: 5px;
+}
+
+.footer > span:last-child { text-align: right; }
+
+@media (max-width: 520px) {
+  .footer { row-gap: 10px; }
+  .footer > span:last-child { text-align: left; }
+}

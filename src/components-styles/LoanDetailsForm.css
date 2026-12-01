@@ -1,0 +1,21 @@
+.inputs-panel { position: relative; z-index: 2; }
+.panel-title { position: relative; }
+.panel-title .reset-button { margin-left: auto; }
+.field-row .tenure-group { position: relative; z-index: 3; }
+.tenure-group .field-label { margin-bottom: 7px; }
+.tenure-group .field-label > span { font-size: 8px; }
+.tenure-group .tenure-picker { margin-top: 1px; }
+.tenure-group > small.error {
+  display: block;
+  margin-top: 5px;
+  color: #bf514a;
+  font-size: 9px;
+  line-height: 1.4;
+}
+
+.inputs-panel input:focus-visible {
+  outline: 2px solid #278c6c;
+  outline-offset: 2px;
+}
+
+.assumption { line-height: 1.45; }

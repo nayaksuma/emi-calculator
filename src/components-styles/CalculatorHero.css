@@ -1,0 +1,27 @@
+.hero-visual .mini-bars i {
+  transition: height 350ms ease, background-color 180ms ease;
+}
+
+.hero-visual .mini-bars i:hover { background: #c9e779; }
+
+.hero-visual .visual-card {
+  animation: card-arrive 450ms ease both;
+  transform-origin: center;
+}
+
+.hero-visual .float-tag { animation: tag-arrive 500ms 100ms ease both; }
+
+@keyframes card-arrive {
+  from { opacity: 0; transform: translateY(8px) rotate(-3deg); }
+  to { opacity: 1; transform: translateY(0) rotate(-3deg); }
+}
+
+@keyframes tag-arrive {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-visual .visual-card, .hero-visual .float-tag { animation: none; }
+  .hero-visual .mini-bars i { transition: none; }
+}
